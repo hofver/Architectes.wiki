@@ -1,0 +1,1 @@
+Ce dossier a pour but de retracer l'évolution de la place des femmes dans le monde de l'architecture en rendant compte des principaux défis que ces dernières pourraient avoir eu au cours de leur carrière. 

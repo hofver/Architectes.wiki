@@ -4,5 +4,5 @@ Ce dossier a pour but de retracer la vie de femmes architectes, de rendre compte
 Pour rappel, la première femme architecte à été diplômée en Finlande en 1890.
 
 ## Informations 
-- [Listes](https://fr.wikipedia.org/wiki/Liste_de_femmes_architectes) des architectes
+- [Listes](https://github.com/hofver/femmes_architectes/wiki/Liste-des-femmes-architectes) des architectes
 

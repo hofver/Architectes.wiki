@@ -5,4 +5,5 @@ Pour rappel, la première femme architecte à été diplômée en Finlande en 18
 
 ## Informations 
 - [Listes](https://github.com/hofver/femmes_architectes/wiki/Listes-des-femmes-architectes)
+* [Problématique et questionnements](https://github.com/hofver/femmes_architectes/wiki/Listes-des-femmes-architectes)
 

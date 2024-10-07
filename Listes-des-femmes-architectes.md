@@ -1,1 +1,1 @@
-*[https://fr.wikipedia.org/wiki/Liste_de_femmes_architectes]
+* [https://fr.wikipedia.org/wiki/Liste_de_femmes_architectes]

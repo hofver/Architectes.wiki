@@ -13,6 +13,12 @@
 * date fin
 * commentaire
 
+### Conjoint
+* nom
+* métier
+* date anniv
+* date mort
+
 ### Descendance
 * nom
 * date anniversaire
@@ -49,3 +55,24 @@
 * commentaire
 
 ## Relations
+* personne est marié.e
+* personne est marié à conjoint
+* personne a eu enfant
+* personne a été dans formation
+* personne a fait projet
+* personne est membre de organisation
+* personne incarne un rôle
+* personne a reçu un prix
+* enfant a pour parents
+* projet a pour auteur personne
+* projet a reçu prix
+
+
+
+
+
+
+
+
+
+

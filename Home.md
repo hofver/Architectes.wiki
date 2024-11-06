@@ -11,7 +11,7 @@ Ce dossier a pour objectif de retracer la vie professionnelle et familiale des f
 
 ### Introduction à la base de donées
 * [Commentaire du modèle conceptuel](...)
-* [Modèle logique](...)
+* [Modèle logique](https://github.com/hofver/femmes_architectes.wiki.git)
 
 ### Récupération et analyse des données existantes
 * [Explorer](...)

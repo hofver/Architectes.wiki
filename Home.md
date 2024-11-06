@@ -5,7 +5,7 @@ Ce dossier a pour objectif de retracer la vie professionnelle et familiale des f
 ## Informations 
 
 ### Phase exploratoire
-- [Listes](https://github.com/hofver/femmes_architectes/wiki/Listes-des-femmes-architectes)
+* [Listes](https://github.com/hofver/femmes_architectes/wiki/Listes-des-architectes)
 * [Problématique et questionnements](https://github.com/hofver/femmes_architectes/wiki/Probl%C3%A9matique-et-questionnements)
 * [Catalogue](https://github.com/hofver/femmes_architectes/wiki/catalogue)
 

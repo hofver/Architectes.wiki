@@ -6,7 +6,7 @@ Ce dossier a pour objectif de retracer la vie professionnelle et familiale des f
 
 ### Phase exploratoire
 * [Listes](https://github.com/hofver/femmes_architectes/wiki/Listes-des-architectes)
-* [Problématique et questionnements](https://github.com/hofver/femmes_architectes/wiki/Probl%C3%A9matique-et-questionnements)
+* [Problématique et questionnements](https://github.com/hofver/femmes_architectes/wiki/Questionnements-et-probl%C3%A9matique)
 * [Catalogue](https://github.com/hofver/femmes_architectes/wiki/catalogue)
 
 ### Introduction à la base de donées

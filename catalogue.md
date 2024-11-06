@@ -5,12 +5,16 @@
 * origine
 * genre
 
-## Famille
-* mari
-* femme
+## Mariage
+* nom conjoint
 * date début
 * date fin
-* enfant 
+* commentaire
+
+## Descendance
+* nom
+* date anniversaire
+* date mort
 
 ## Formation
 * nom
@@ -30,3 +34,9 @@
 * nom
 * type
 * lieu
+
+## Membership
+* nom 
+* date début
+* date fin
+* commentaire

@@ -1,16 +1,22 @@
-person(pk_person, name, definition, gender, death_date, fk_birth, notes)
+person(pk_person, name, gender, birth_date, death_date, origin)
 
-pursuit(pk_pursuit, fk_person, fk_occupation, fk_organisation, begin_date, end_date, sources, notes)
+union(pk_union, fk_person, fk_partner, fk_descendants begin_date, end_date, notes)
+
+partner(pk_partner, fk_descendants, name, gender, notes)
+
+descendants(pk_descendants, fk_person, fk_partner, name, gender, birth_date, notes)
+
+occupation(pk_occupation, fk_geographical_place, name, definition, notes)
+
+pursuit(pk_pursuit, fk_person, fk_occupation, fk_organisation, begin_date, end_date, notes)
 
 organisation(pk_organisation, fk_geographical_place, name, definition, notes)
 
 occupation(pk_occupation, name, definition, notes)
 
-birth(pk_birth, date, fk_geographical_place, fk_union, sources, notes)
 
-union(pk_union, fk_union_type, begin_date, end_date, fk_person_1, fk_person_2, sources, notes)
 
-union_type(pk_union_type, name, definition, notes)
+
 
 tag(pk_tag, fk_parent_tag, name, definition, notes)
 

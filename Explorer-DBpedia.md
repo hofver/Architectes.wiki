@@ -1,5 +1,6 @@
-
 Sur : https://fr.dbpedia.org/page/Architecte
+
+https://fr.dbpedia.org/sparql
 
 
 Chercher une liste de personne :

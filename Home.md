@@ -14,6 +14,6 @@ Ce dossier a pour objectif de retracer la vie professionnelle et familiale des f
 * [Modèle logique](https://github.com/hofver/femmes_architectes/wiki/Mod%C3%A8le-relationnel)
 
 ### Récupération et analyse des données existantes
-* [Explorer](...)
+* [Explorer](https://github.com/hofver/femmes_architectes/wiki/Explorer-DBpedia)
 * [Importer](...)
 * [Visualiser](...)

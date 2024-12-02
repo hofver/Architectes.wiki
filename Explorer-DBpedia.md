@@ -1,0 +1,24 @@
+https://fr.dbpedia.org/sparql
+
+Chercher une liste de personne :
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?s
+WHERE { 
+?s dbo:knownFor <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person.
+  }
+``` 
+Sur cette requête il y en a plus :
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT (COUNT(*) as ?effectif)
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person.
+  }
+```

@@ -21,4 +21,16 @@ WHERE {
 ?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
   ?s a dbo:Person.
   }
+``` 
+En utilisant la propriété "occupation", je recherche les dates de naissances :
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT ?s ?birthDate
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person;
+    dbo:birthDate  ?birthDate.
+  }
 ```

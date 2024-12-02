@@ -34,3 +34,14 @@ WHERE {
     dbo:birthDate  ?birthDate.
   }
 ```
+Les citoyennetés des personnes : 
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT ?s ?citizenship
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person;
+    dbo:citizenship  ?citizenship.
+  }
+```

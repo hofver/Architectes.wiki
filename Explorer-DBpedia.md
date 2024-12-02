@@ -1,4 +1,3 @@
-https://fr.dbpedia.org/sparql
 
 Sur : https://fr.dbpedia.org/page/Architecte
 

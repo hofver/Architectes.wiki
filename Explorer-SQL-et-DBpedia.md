@@ -1,3 +1,16 @@
+## SQL
+
+les quatre personnes de références pour explorer la mise de données dans sql
+
+https://fr.wikipedia.org/wiki/Beth_Gal%C3%AD
+https://fr.wikipedia.org/wiki/Thomas_Andrews
+https://fr.wikipedia.org/wiki/Salima_Naji
+https://fr.wikipedia.org/wiki/Eug%C3%A8ne_Flanneau
+
+
+
+## DBpedia
+
 Sur : https://fr.dbpedia.org/page/Architecte
 
 https://fr.dbpedia.org/sparql

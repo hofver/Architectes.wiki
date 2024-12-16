@@ -73,6 +73,19 @@ WHERE {
     dbo:nationality  ?nationality.
   }
 ```
+Nationnalité et année : 
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?s ?nationality ?birthYear
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person;
+    dbo:nationality  ?nationality;
+    dbo:birthDate  ?birthDate. 
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)}
+```
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
 PREFIX dbo: <http://dbpedia.org/ontology/>

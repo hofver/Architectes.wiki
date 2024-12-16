@@ -27,6 +27,7 @@ WHERE {
   ?s a dbo:Person.
   }
 ``` 
+
 Sur cette requête il y en a plus :
 
 ```
@@ -38,6 +39,22 @@ WHERE {
   ?s a dbo:Person.
   }
 ``` 
+
+Différentes propriétés : 
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?p (count(*) as ?eff)
+
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person;
+    ?p ?o.
+  }
+group by ?p
+order by desc( ?eff)
+```
+
 En utilisant la propriété "occupation", je recherche les dates de naissances :
 
 ```
@@ -87,17 +104,4 @@ WHERE {
 BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)}
 ```
 
-Différentes propriétés : 
-```
-PREFIX dbr: <http://dbpedia.org/resource/>
-PREFIX dbo: <http://dbpedia.org/ontology/>
-SELECT DISTINCT ?p (count(*) as ?eff)
 
-WHERE { 
-?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
-  ?s a dbo:Person;
-    ?p ?o.
-  }
-group by ?p
-order by desc( ?eff)
-```

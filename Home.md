@@ -9,7 +9,7 @@ Ce dossier a pour objectif de retracer la vie professionnelle et familiale des f
 * [ Questionnements et problématique](https://github.com/hofver/femmes_architectes/wiki/Questionnements-et-probl%C3%A9matique)
 * [Catalogue](https://github.com/hofver/femmes_architectes/wiki/catalogue)
 
-### Introduction à la base de donées
+### Introduction à la base de données
 * [Commentaire du modèle conceptuel](...)
 * [Modèle logique](https://github.com/hofver/femmes_architectes/wiki/Mod%C3%A8le-relationnel)
 

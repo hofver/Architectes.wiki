@@ -83,3 +83,17 @@ WHERE {
     dbo:nationality  ?nationality.
   }
 ```
+Différentes propriétés : 
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?p (count(*) as ?eff)
+
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person;
+    ?p ?o.
+  }
+group by ?p
+order by desc( ?eff)
+```

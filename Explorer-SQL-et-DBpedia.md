@@ -73,3 +73,13 @@ WHERE {
     dbo:nationality  ?nationality.
   }
 ```
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT DISTINCT ?s ?nationality
+WHERE { 
+?s dbo:occupation <http://fr.dbpedia.org/resource/Architecte> .
+  ?s a dbo:Person;
+    dbo:nationality  ?nationality.
+  }
+```

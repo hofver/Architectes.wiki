@@ -15,5 +15,5 @@ Ce dossier a pour objectif de retracer la vie professionnelle et familiale des f
 
 ### Récupération et analyse des données existantes
 * [Explorer](https://github.com/hofver/Architectes/wiki/Explorer-SQL-et-DBpedia)
-* [Importer](...)
+* [Importer](https://github.com/hofver/Architectes/wiki/Importer)
 * [Visualiser](...)

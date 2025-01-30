@@ -3,26 +3,16 @@
 ### Personne
 * nom
 * date de naissance
-* lieu de naissance
 * origine
 * genre
 
-### Mariage
-* nom conjoint
-* date début
-* date fin
+### Birth
+* date
 * commentaire
 
-### Conjoint
-* nom
-* métier
-* date anniv
-* date mort
-
-### Descendance
-* nom
-* date anniversaire
-* date mort
+### Relationship
+* type
+* commentaire
 
 ### Formation
 * nom
@@ -31,20 +21,23 @@
 * date fin
 * commentaire
 
-### Projets
+### Occupation
 * nom
+* type
 * lieu
 * date début
 * date fin
 * commentaire
 
-### Organisation
+### Pursuit
+* date début
+* date fin
+* commentaire
+
+### Projets
 * nom
 * type
 * lieu
-
-### Membership
-* nom 
 * date début
 * date fin
 * commentaire
@@ -53,6 +46,18 @@
 * nom
 * date
 * commentaire
+
+### Organisation
+* nom
+* type
+* lieu
+* commentaire
+
+### Geographical place
+* nom 
+* commentaire
+
+
 
 ## Relations
 * personne est marié.e
@@ -67,6 +72,7 @@
 * projet a pour auteur personne
 * projet a reçu prix
 
+Complément aux permanent items : lapse de temps et lieux 
 
 
 
